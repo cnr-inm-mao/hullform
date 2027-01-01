@@ -1,0 +1,55 @@
+name: Publish to PyPI
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  publish:
+    name: Publish verified release artifacts
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/hullform
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      RELEASE_TAG: ${{ github.event.release.tag_name }}
+
+    steps:
+      - name: Download the release distributions and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          mkdir artifacts
+          gh release download "$RELEASE_TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --dir artifacts \
+            --pattern '*.whl' \
+            --pattern '*.tar.gz' \
+            --pattern 'SHA256SUMS'
+
+      - name: Verify the tag, distribution names and SHA256 checksums
+        working-directory: artifacts
+        run: |
+          set -euo pipefail
+          version="${RELEASE_TAG#v}"
+          wheel="hullform-${version}-py3-none-any.whl"
+          sdist="hullform-${version}.tar.gz"
+          shopt -s nullglob
+          distributions=(*.whl *.tar.gz)
+          test "${#distributions[@]}" -eq 2
+          printf '%s\n' "$wheel" "$sdist" | sort > expected-names
+          sed 's/\r$//' SHA256SUMS > checksums
+          sed -E 's/^[0-9a-f]{64} [ *]//' checksums | sort | diff -u expected-names -
+          sha256sum --check --strict checksums
+          mkdir ../dist
+          mv -- "$wheel" "$sdist" ../dist/
+
+      - name: Publish package distributions to PyPI
+        uses: pypa/gh-action-pypi-publish@v1.14.2
+        with:
+          packages-dir: dist/

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "hullform"
 version = "1.0.0"
 description = "Parametric hull geometry for single- and multihull topologies."
-readme = "docs/package_description.md"
+readme = "README.md"
 requires-python = ">=3.12"
 license = "BSD-3-Clause"
 license-files = ["LICENSE", "NOTICE"]
@@ -23,6 +23,7 @@ keywords = [
   "multihull",
 ]
 classifiers = [
+  "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Science/Research",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.12",
@@ -44,6 +45,7 @@ test = ["pytest>=8"]
 
 [project.urls]
 Homepage = "https://github.com/cnr-inm-mao/hullform"
+Repository = "https://github.com/cnr-inm-mao/hullform"
 Documentation = "https://github.com/cnr-inm-mao/hullform/blob/main/docs/user-guide.md"
 Issues = "https://github.com/cnr-inm-mao/hullform/issues"
 

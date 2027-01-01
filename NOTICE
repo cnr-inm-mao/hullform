@@ -3,9 +3,20 @@ HullForm
 
 Copyright (c) 2026 Andrea Serani.
 
-Author and developer: Andrea Serani.
-Development was supported by the U.S. Office of Naval Research (ONR).
+Licensed under the BSD 3-Clause License (see LICENSE).
 
+Funding and institutional requirements
+--------------------------------------
+Development of HullForm, as of the whole Hull family of tools, was supported
+by the U.S. Office of Naval Research (ONR), under Grant No. N00014-26-1-2164,
+as part of the BEAM project (Bayesian Exploration and Optimization for
+Hull-form Architecture and Producibility Modeling). The views and conclusions
+expressed in this software and its documentation are those of the authors and
+do not necessarily reflect the views of the Office of Naval Research. The
+author's recorded affiliation is CNR-INM, Institute of Marine Engineering.
+
+Third-party software
+--------------------
 HullForm uses the OpenCASCADE Technology geometry kernel through the
 cadquery-ocp Python bindings (Apache-2.0; OCCT is LGPL-2.1 with the OCCT
 exception). They are installed as separate Python dependencies and retain

@@ -1,7 +1,7 @@
 # HullForm 1.0 validation summary
 
 This page records how HullForm 1.0 was checked before release. The checks are
-those described in Chapter 7 of the manual.
+those described in Chapter 7 of the manual; Chapter 10 summarizes the results.
 
 ## Geometry qualification
 

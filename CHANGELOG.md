@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## [1.0.0] - 2027-01-01
 
 First release of HullForm as a standalone, geometry-only tool built on
 OpenCASCADE (`cadquery-ocp==7.9.3.1.1`).
