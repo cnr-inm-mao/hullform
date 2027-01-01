@@ -1,0 +1,100 @@
+assembly:
+  name: slender_transom_trimaran
+  schema_version: hullform-0.1
+  configuration: trimaran
+  hulls:
+  - id: main
+    slot: hull_0
+    role: main_hull
+    side: center
+    relation: independent
+    geometry:
+      principal_dimensions:
+        length: 23.25
+        beam: 3.41
+        depth: 1.848
+        design_draft: 1.008
+      longitudinal_shape:
+        fullness: 0.65
+      section:
+        type: round
+        chine_type: none
+        symmetric:
+          fullness: 2.2
+          deadrise_angle: 8.0
+          flare_angle: 8.0
+      bow:
+        type: conventional
+        length_ratio: 0.5
+        fullness: 1.0
+      stern:
+        type: transom
+        length_ratio: 0.5
+        fullness: 1.0
+        transom_width_ratio: 0.75
+      terminal_design:
+        family: round_bilge_multihull_v2
+        forefoot:
+          type: rounded_forefoot_v1
+          run_m: 0.651
+          rise_m: 0.462
+        transom_section:
+          type: planar_superellipse_v1
+          exponent: 4.0
+        deck:
+          type: horizontal_closure_v1
+  - id: port_ama
+    slot: hull_1
+    role: ama
+    side: port
+    relation: independent
+    transform:
+      x: -5.7
+      y: 5.16
+      z: 0.25
+    geometry:
+      principal_dimensions:
+        length: 9.3
+        beam: 1.008
+        depth: 1.254
+        design_draft: 0.758
+      longitudinal_shape:
+        fullness: 0.65
+      section:
+        type: round
+        chine_type: none
+        symmetric:
+          fullness: 2.2
+          deadrise_angle: 8.0
+          flare_angle: 8.0
+      bow:
+        type: conventional
+        length_ratio: 0.5
+        fullness: 1.0
+      stern:
+        type: transom
+        length_ratio: 0.5
+        fullness: 1.0
+        transom_width_ratio: 0.75
+      terminal_design:
+        family: round_bilge_multihull_v2
+        forefoot:
+          type: rounded_forefoot_v1
+          run_m: 0.434
+          rise_m: 0.3135
+        transom_section:
+          type: planar_superellipse_v1
+          exponent: 4.0
+        deck:
+          type: horizontal_closure_v1
+  - id: starboard_ama
+    slot: hull_2
+    role: ama
+    side: starboard
+    relation:
+      kind: mirrored
+      source: port_ama
+    transform:
+      x: -5.7
+      y: -5.16
+      z: 0.25

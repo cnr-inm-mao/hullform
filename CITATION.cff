@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use HullForm in research, please cite the archived software release."
+title: "HullForm: Parametric hull-form models and geometry workflows"
+type: software
+abstract: "Parametric hull geometry generation for preliminary naval design, with STEP, IGES and STL exports. Development was supported by the U.S. Office of Naval Research (ONR)."
+authors:
+  - family-names: Serani
+    given-names: Andrea
+    affiliation: "CNR-INM, Institute of Marine Engineering"
+version: 1.0.0
+license: BSD-3-Clause
+keywords:
+  - naval architecture
+  - parametric geometry
+  - multihull
+  - OpenCASCADE
+  - CAD
+repository-code: "https://github.com/cnr-inm-mao/hullform"

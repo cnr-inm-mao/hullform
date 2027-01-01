@@ -1,0 +1,13 @@
+{
+  "schema": "hullform-build-1.0",
+  "success": true,
+  "solid_count": 3,
+  "face_count": 30,
+  "closed_volume_m3": 99.79757280580719,
+  "step_relative_volume_error": 4.8557307774542407e-14,
+  "iges_reimport_face_count": 30,
+  "stl_triangle_count": 54381,
+  "stl_linear_deflection_mm": 2.0,
+  "stl_angular_deflection_rad": 0.15,
+  "stl_manifold_certified": false
+}

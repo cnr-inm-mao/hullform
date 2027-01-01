@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.iges binary
+*.step binary
+*.stl binary
+*.pdf binary
+*.png binary
+*.gif binary
+*.mp4 binary

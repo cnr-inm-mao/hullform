@@ -1,0 +1,12 @@
+HullForm
+========
+
+Copyright (c) 2026 Andrea Serani.
+
+Author and developer: Andrea Serani.
+Development was supported by the U.S. Office of Naval Research (ONR).
+
+HullForm uses the OpenCASCADE Technology geometry kernel through the
+cadquery-ocp Python bindings (Apache-2.0; OCCT is LGPL-2.1 with the OCCT
+exception). They are installed as separate Python dependencies and retain
+their own copyright and licence terms.

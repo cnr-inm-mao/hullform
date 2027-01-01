@@ -1,0 +1,68 @@
+assembly:
+  name: reference_catamaran
+  schema_version: hullform-0.1
+  configuration: catamaran
+  hulls:
+  - id: port_demihull
+    slot: hull_1
+    role: demihull
+    side: port
+    relation: independent
+    transform:
+      x: 0.0
+      y: 5.0
+      z: 0.0
+    geometry:
+      principal_dimensions:
+        length: 18.0
+        beam: 2.0
+        depth: 2.2
+        design_draft: 1.2
+      longitudinal_shape:
+        fullness: 0.65
+      section:
+        type: round
+        chine_type: none
+        port:
+          fullness: 2.2
+          deadrise_angle: 8.0
+          flare_angle: 8.0
+        starboard:
+          fullness: 2.2
+          deadrise_angle: 8.0
+          flare_angle: 8.0
+      bow:
+        type: conventional
+        length_ratio: 0.5
+        fullness: 1.0
+      stern:
+        type: transom
+        length_ratio: 0.5
+        fullness: 1.0
+        transom_width_ratio: 0.75
+        transom_draft_ratio: 0.0
+        transom_rake_angle: 0.0
+      terminal_design:
+        family: round_bilge_multihull_v2
+        forefoot:
+          type: rounded_forefoot_v1
+          run_m: 0.7
+          rise_m: 0.55
+        transom_section:
+          type: planar_superellipse_v1
+          exponent: 4.0
+        deck:
+          type: horizontal_closure_v1
+  - id: starboard_demihull
+    slot: hull_2
+    role: demihull
+    side: starboard
+    relation:
+      kind: mirrored
+      source: port_demihull
+    transform:
+      x: 0.0
+      y: -5.0
+      z: 0.0
+  metadata:
+    purpose: reference_demihull_pair

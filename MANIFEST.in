@@ -1,0 +1,6 @@
+include CITATION.cff
+include docs/package_description.md
+prune examples
+prune assets
+prune tests
+prune .github

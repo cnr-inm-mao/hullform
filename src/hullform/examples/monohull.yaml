@@ -1,0 +1,50 @@
+assembly:
+  name: round_bilge_monohull
+  schema_version: hullform-0.1
+  configuration: monohull
+  hulls:
+    - id: main
+      slot: hull_0
+      role: main_hull
+      side: center
+      relation: independent
+      geometry:
+        principal_dimensions:
+          length: 25.0
+          beam: 5.75
+          depth: 2.3
+          design_draft: 1.2
+        longitudinal_shape:
+          fullness: 0.65
+        section:
+          type: round
+          chine_type: none
+          symmetric:
+            fullness: 2.2
+            deadrise_angle: 8.0
+            flare_angle: 8.0
+        bow:
+          type: conventional
+          length_ratio: 0.35
+          fullness: 1.0
+        stern:
+          type: transom
+          length_ratio: 0.35
+          fullness: 1.0
+          transom_width_ratio: 0.725
+          transom_draft_ratio: 0.0
+          transom_rake_angle: 0.0
+        terminal_design:
+          family: round_bilge_monohull_v1
+          forefoot:
+            type: rounded_forefoot_v1
+            run_m: 0.7
+            rise_m: 0.55
+          transom_section:
+            type: planar_superellipse_v1
+            exponent: 4.0
+          deck:
+            type: horizontal_closure_v1
+  metadata:
+    purpose: symmetric_monohull_example
+    symmetry: mandatory_local_port_starboard
